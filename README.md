@@ -9,6 +9,16 @@ Focused on the intersection of AI research and systems engineering.
 
 ---
 
+**The Codex:** [tinevimbomusingadi.github.io](https://tinevimbomusingadi.github.io), the full story, research and every project.
+
+### Recent
+
+- **Econet E-Novate Hackathon 2026: 3rd place, US$3,000** (University Category). Three stages, three agents: [Hallucination Hunt](https://github.com/TinevimboMusingadi/eco-hacks-stage1) → [Untouched](https://github.com/TinevimboMusingadi/special-meme) → [MusikaAI](https://github.com/TinevimboMusingadi/potential-bassoon).
+- **POTRAZ AI4I Challenge 2026: Champion** · **Cassava AI Hackathon at Deep Learning Indaba 2026: 3rd prize**
+- Research write-ups: [Knowing when to think fast or slow](https://tinevimbomusingadi.github.io/kwtfs-blog/) · [Batched steering on TPU](https://tinevimbomusingadi.github.io/steering-blog/)
+
+---
+
 ### Focus
 
 - **AI Research:** Mechanistic interpretability (understanding internal representations and circuit dynamics) and Reinforcement Learning in LLMs (GRPO, adaptive compute, and reasoning modes).
@@ -19,6 +29,9 @@ Focused on the intersection of AI research and systems engineering.
 
 ### Selected Work
 
+- **[Interp-tools-wsp](https://github.com/TinevimboMusingadi/Interp-tools-wsp)**: Do interpretability tools make LLM agents better at reading and editing weights directly (weight-space programming)?
+- **[kwtfs-public](https://github.com/TinevimboMusingadi/kwtfs-public)**: One model learns when to decide in one step, answer directly, or reason (Qwen3-4B, Tunix, TPU).
+- **[llm-steering-tpu](https://github.com/TinevimboMusingadi/llm-steering-tpu)**: Hundreds of LLM steering experiments in one forward pass (TorchTPU Sprint 26H4).
 - **[knowing-when-to-think-fast-slow](https://github.com/TinevimboMusingadi/knowing-when-to-think-fast-slow)** — Dynamic System 1 vs. System 2 compute allocation in language models.
 - **[GRPO-tpu2](https://github.com/TinevimboMusingadi/GRPO-tpu2)** — Multi-host RL training on Google TPU v6e-64 clusters using MaxText and Cluster Toolkit.
 - **[ssd-tpu-](https://github.com/TinevimboMusingadi/ssd-tpu-)** — Speculative Speculative Decoding on Google TPUs using JAX (Gemma & Qwen).
